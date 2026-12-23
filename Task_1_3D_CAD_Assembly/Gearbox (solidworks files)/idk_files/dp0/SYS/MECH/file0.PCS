@@ -1,0 +1,78 @@
+******************************************************************************
+(C) Copyright 1992-2004
+Computational Applications and System Integration Inc.
+All rights Reserved.
+******************************************************************************
+
+Job:file0	at:Sat Dec 19 14:16:01 2026
+
+
+	Number of cores used (Distributed Memory Parallel): 4
+	Degrees of Freedom: 123870
+	DOF Constraints: 6318
+	CP/CE Constraints: 6
+	CP/CE Constraints (spanning CPU domains): 0
+	Elements: 25809
+		Assembled: 25809
+		Implicit: 0
+	Nodes: 41288
+	Number of Load Cases: 1
+
+	Nonzeros in Upper Triangular part of
+	             Global Stiffness Matrix : 4746231
+	Nonzeros in Preconditioner: 2375846
+		*** Precond Reorder: Mindegree ***
+		Nonzeros in V: 197373
+		Nonzeros in factor: 1930715
+		Equations in factor: 10267
+	*** Level of Difficulty: 3 (primal preconditioner) ***
+
+
+	Total Operation Count: 4.44003e+09
+	Total Number of Cycles In PCG: 1
+	Total Iterations In PCG: 131
+	Average Iterations Per Load Case:  131.0
+	PCG Stopping Criteria Selector: DISJUNCTION_OF_NORMS
+	Achieved PCG Stopping Criterion: A_NORM_OF_ERROR
+	Final PCG Status: SUCCESS_STATUS
+	Input PCG Error Tolerance: 1e-08
+	Achieved PCG Error Tolerance: 8.51195e-09
+
+
+	DETAILS OF PCG SOLVER SETUP TIME(secs)        Cpu        Wall
+	     Gather Finite Element Data              0.03        0.03
+	     Element Matrix Assembly                 0.33        0.38
+
+	DETAILS OF PCG SOLVER SOLUTION TIME(secs)     Cpu        Wall
+	     Preconditioner Construction             0.03        0.03
+	     Preconditioner Factoring                0.06        0.13
+	     Apply Boundary Conditions               0.02        0.02
+	     Preconditioned CG Iterations            0.72        2.46
+	          Multiply With A                    0.14        0.34
+	               Multiply With A22             0.06        0.25
+	               Multiply with Cp/Ce           0.00        0.00
+	               Communication Overhead        0.08        0.09
+	          Solve With Precond                 0.38        1.88
+	               Solve With Right Precond      0.00        0.03
+	               Direct Solve                  0.34        1.81
+	               Communication Overhead        0.00        0.00
+	               Solve With Left Precond       0.03        0.04
+******************************************************************************
+	     TOTAL PCG SOLVER SOLUTION CP TIME      =       0.83 secs
+	     TOTAL PCG SOLVER SOLUTION ELAPSED TIME =       2.63 secs
+******************************************************************************
+	Total Memory Usage at CG         :       1.45 GB
+	PCG Memory Usage at CG           :       0.10 GB
+	Memory Usage for Matrix          :       0.06 GB
+	*** I/O Reduction Mode Activated ***
+******************************************************************************
+	Multiply with A Memory Bandwidth :      33.62 GB/s
+	Mult w/ A Memory Bandwidth (old) :      66.71 GB/s
+	Multiply with A GFLOP Rate       :       7.16 GFlops
+	Solve With Precond GFLOP Rate    :       0.66 GFlops
+	Precond Factoring GFLOP Rate     :       3.91 GFlops
+******************************************************************************
+	Total amount of I/O read         :       0.00 GB
+	Total amount of I/O written      :       0.00 GB
+******************************************************************************
+
